@@ -1,0 +1,14 @@
+.venv/
+.env
+.git/
+.vscode/
+__pycache__/
+**/__pycache__/
+*.pyc
+.DS_Store
+01_research/
+02_data/
+03_database/
+05_diagrams/
+06_report/
+07_media/

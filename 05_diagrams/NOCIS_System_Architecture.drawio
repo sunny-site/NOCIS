@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="NOCIS Sistem Mimarisi" id="LZKelpz0qLPMrWcD4RJa">
+    <mxGraphModel dx="1803" dy="1236" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=41;fontColor=#560A99;" value="&lt;b&gt;NOCIS&lt;/b&gt;  /  Sistem Mimarisi" vertex="1">
+          <mxGeometry height="60" width="1410" x="45" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-2" parent="1" style="text;html=1;align=left;fontSize=16;fontColor=#68577D;" value="Nosiseptif Hesaplamalı Zekâ Sistemi • Pelin Sunaz Surun • Biruni Üniversitesi • 2026" vertex="1">
+          <mxGeometry height="35" width="1410" x="45" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-3" parent="1" style="rounded=1;arcSize=4;dashed=1;strokeColor=#B8A5D1;fillColor=none;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="935" width="1575" x="35" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-4" parent="1" style="text;html=1;align=left;fontSize=14;fontStyle=1;fontColor=#8063AC;" value="YEREL ÇALIŞMA ORTAMI  /  macOS • Python • PostgreSQL 18" vertex="1">
+          <mxGeometry height="32" width="1390" x="55" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-5" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EEE5FA;strokeColor=#A58ACD;strokeWidth=1.5;fontColor=#34264B;fontSize=15;spacing=10;" value="&lt;b&gt;01 / Sentetik veri üretimi&lt;/b&gt;&lt;br&gt;generate_data.py&lt;br&gt;5 senaryo • gürültü • gecikme • eksik veri" vertex="1">
+          <mxGeometry height="110" width="290" x="75" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-6" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EEE5FA;strokeColor=#A58ACD;strokeWidth=1.5;fontColor=#34264B;fontSize=15;spacing=10;" value="&lt;b&gt;Nöron simülasyon motoru&lt;/b&gt;&lt;br&gt;simulation.py&lt;br&gt;Normal • CIPA benzeri • ChR2 esinli" vertex="1">
+          <mxGeometry height="110" width="290" x="75" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-7" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E7DBF7;strokeColor=#A58ACD;strokeWidth=1.5;fontColor=#34264B;fontSize=15;spacing=10;" value="&lt;b&gt;Deney yürütme motoru&lt;/b&gt;&lt;br&gt;run_experiments.py&lt;br&gt;300 deney / 36.000 ölçüm" vertex="1">
+          <mxGeometry height="125" width="290" x="450" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-8" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=22;fillColor=#6D5292;strokeColor=#493461;fontColor=#FFFFFF;fontSize=15;spacing=12;" value="&lt;b&gt;02 / PostgreSQL · nocis_db&lt;/b&gt;&lt;br&gt;&lt;br&gt;research_sources&lt;br&gt;neuron_profiles&lt;br&gt;experiments&lt;br&gt;sensor_readings&lt;br&gt;neural_responses&lt;br&gt;model_runs&lt;br&gt;risk_predictions&lt;br&gt;&lt;br&gt;7 ilişkisel tablo • JSONB alanları" vertex="1">
+          <mxGeometry height="302" width="330" x="840" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-9" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EEE5FA;strokeColor=#A58ACD;strokeWidth=1.5;fontColor=#34264B;fontSize=15;spacing=10;" value="&lt;b&gt;03 / Makine öğrenmesi&lt;/b&gt;&lt;br&gt;train_models.py&lt;br&gt;Özellik mühendisliği • grup bazlı ayrım&lt;br&gt;Logistic Regression • Random Forest&lt;br&gt;Gradient Boosting • kural tabanlı yöntem" vertex="1">
+          <mxGeometry height="160" width="330" x="430" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-10" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A58ACD;strokeWidth=1.5;fontColor=#34264B;fontSize=15;spacing=10;" value="&lt;b&gt;Yerel model dosyaları&lt;/b&gt;&lt;br&gt;02_data/models/*.joblib&lt;br&gt;model_results.csv" vertex="1">
+          <mxGeometry height="105" width="290" x="70" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-11" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E7DBF7;strokeColor=#A58ACD;strokeWidth=1.5;fontColor=#34264B;fontSize=15;spacing=10;" value="&lt;b&gt;04 / Streamlit araştırma paneli&lt;/b&gt;&lt;br&gt;app.py • Plotly&lt;br&gt;Genel bakış • Nöron laboratuvarı&lt;br&gt;Deney merkezi • ML analizi • Kaynaklar" vertex="1">
+          <mxGeometry height="160" width="265" x="1310" y="247.5" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-12" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EEE5FA;strokeColor=#A58ACD;strokeWidth=1.5;fontColor=#34264B;fontSize=15;spacing=10;" value="&lt;b&gt;Dijital → optik simülasyon&lt;/b&gt;&lt;br&gt;Kayıtlı test tahmini → varsayımsal uyaran → kanal aktivasyonu" vertex="1">
+          <mxGeometry height="125" width="265" x="1260" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-13" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A58ACD;strokeWidth=1.5;fontColor=#34264B;fontSize=15;spacing=10;" value="&lt;b&gt;05 / Kullanıcı&lt;/b&gt;&lt;br&gt;Safari / web tarayıcısı&lt;br&gt;localhost:8501" vertex="1">
+          <mxGeometry height="105" width="265" x="1241" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-14" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A58ACD;strokeWidth=1.5;fontColor=#34264B;fontSize=15;spacing=10;" value="&lt;b&gt;Bağlantı katmanı&lt;/b&gt;&lt;br&gt;database.py • psycopg • .env&lt;br&gt;PostgreSQL TCP localhost:5432" vertex="1">
+          <mxGeometry height="105" width="320" x="850" y="723" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-15" edge="1" parent="1" source="MFkGxzKSQUHkQ9-3-Npx-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#8063AC;fontColor=#51406C;fontSize=12;labelBackgroundColor=#F8F5FC;exitX=1;exitY=0.5;entryX=0;entryY=0.25;" target="MFkGxzKSQUHkQ9-3-Npx-7" value="Sensör verisi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-16" edge="1" parent="1" source="MFkGxzKSQUHkQ9-3-Npx-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#8063AC;fontColor=#51406C;fontSize=12;labelBackgroundColor=#F8F5FC;exitX=1;exitY=0.5;entryX=0;entryY=0.75;" target="MFkGxzKSQUHkQ9-3-Npx-7" value="Nöronal tepki">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-17" edge="1" parent="1" source="MFkGxzKSQUHkQ9-3-Npx-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#8063AC;fontColor=#51406C;fontSize=12;labelBackgroundColor=#F8F5FC;exitX=1;exitY=0.5;entryX=0;entryY=0.3;" target="MFkGxzKSQUHkQ9-3-Npx-8" value="INSERT / SELECT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-18" edge="1" parent="1" source="MFkGxzKSQUHkQ9-3-Npx-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#8063AC;fontColor=#51406C;fontSize=12;labelBackgroundColor=#F8F5FC;exitX=0;exitY=0.78;entryX=1;entryY=0.22;" target="MFkGxzKSQUHkQ9-3-Npx-9" value="SELECT: eğitim ve test verisi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-19" edge="1" parent="1" source="MFkGxzKSQUHkQ9-3-Npx-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#A16DB7;fontColor=#51406C;fontSize=12;labelBackgroundColor=#F8F5FC;exitX=1;exitY=0.55;entryX=0.38;entryY=1;" target="MFkGxzKSQUHkQ9-3-Npx-8" value="INSERT: metrik ve tahmin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-20" edge="1" parent="1" source="MFkGxzKSQUHkQ9-3-Npx-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#8063AC;fontColor=#51406C;fontSize=12;labelBackgroundColor=#F8F5FC;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="MFkGxzKSQUHkQ9-3-Npx-10" value="Model / CSV çıktısı">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-21" edge="1" parent="1" source="MFkGxzKSQUHkQ9-3-Npx-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#8063AC;fontColor=#51406C;fontSize=12;labelBackgroundColor=#F8F5FC;startArrow=block;startFill=1;exitX=1;exitY=0.35;entryX=0;entryY=0.5;" target="MFkGxzKSQUHkQ9-3-Npx-11" value="SQL sorguları ve sonuçlar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-22" edge="1" parent="1" source="MFkGxzKSQUHkQ9-3-Npx-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#8063AC;fontColor=#51406C;fontSize=12;labelBackgroundColor=#F8F5FC;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="MFkGxzKSQUHkQ9-3-Npx-12" value="Tahmin → simülasyon">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-23" edge="1" parent="1" source="MFkGxzKSQUHkQ9-3-Npx-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#8063AC;fontColor=#51406C;fontSize=12;labelBackgroundColor=#F8F5FC;exitX=0.85;exitY=0;entryX=0.85;entryY=1;" target="MFkGxzKSQUHkQ9-3-Npx-11" value="Aktivasyon grafiği">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-24" edge="1" parent="1" source="MFkGxzKSQUHkQ9-3-Npx-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#8063AC;fontColor=#51406C;fontSize=12;labelBackgroundColor=#F8F5FC;startArrow=block;startFill=1;exitX=1;exitY=0.5;entryX=1;entryY=0.8;" target="MFkGxzKSQUHkQ9-3-Npx-11" value="HTTP / WebSocket">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFkGxzKSQUHkQ9-3-Npx-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0E9F8;strokeColor=#D3C3E5;fontColor=#51406C;fontSize=15;align=left;spacing=15;" value="&lt;b&gt;Bilimsel kapsam:&lt;/b&gt; Sentetik veriler ve basitleştirilmiş nöron modelleri kullanılır. Klinik teşhis, tedavi veya gerçek hasta risk tahmini yapılmaz." vertex="1">
+          <mxGeometry height="65" width="1350" x="75" y="960" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
